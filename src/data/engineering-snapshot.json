@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-13T11:55:15Z",
+  "generated_at": "2026-11-30T13:58:31Z",
   "summary": {
     "total": 25,
     "compliant": 25,
     "percent": 100,
-    "ci_green": 7,
-    "ci_total": 7
+    "ci_green": 8,
+    "ci_total": 8
   },
   "repos": [
     {
@@ -17,6 +17,11 @@
       "status": "wip",
       "fate": "create",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -31,6 +36,11 @@
       "status": "wip",
       "fate": "rebuild",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -45,6 +55,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -59,6 +74,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -73,6 +93,11 @@
       "status": "archived",
       "fate": "redirect-archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -87,6 +112,11 @@
       "status": "wip",
       "fate": "create",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -101,6 +131,11 @@
       "status": "active",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -115,6 +150,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -129,6 +169,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -143,6 +188,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -157,6 +207,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -171,6 +226,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -185,6 +245,11 @@
       "status": "active",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -199,6 +264,11 @@
       "status": "wip",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -213,6 +283,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -227,6 +302,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -241,6 +321,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -249,12 +334,17 @@
     {
       "name": "research-pump-cavitation",
       "visibility": "public",
-      "archived": true,
+      "archived": false,
       "kind": "research",
-      "profile": "archived",
-      "status": "archived",
-      "fate": "archive",
-      "ci": null,
+      "profile": "active",
+      "status": "inactive",
+      "fate": "keep",
+      "ci": "success",
+      "badges": {
+        "coverage": false,
+        "quality": false,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -269,6 +359,11 @@
       "status": "active",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -283,6 +378,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -297,6 +397,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -311,6 +416,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -325,6 +435,11 @@
       "status": "wip",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -339,6 +454,11 @@
       "status": "archived",
       "fate": "archive",
       "ci": null,
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
@@ -353,6 +473,11 @@
       "status": "inactive",
       "fate": "keep",
       "ci": "success",
+      "badges": {
+        "coverage": true,
+        "quality": true,
+        "release": true
+      },
       "compliant": true,
       "errors": 0,
       "warnings": 0,
