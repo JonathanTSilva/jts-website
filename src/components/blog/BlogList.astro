@@ -288,11 +288,24 @@ const monthNames = Object.values(t.common.months);
     if (!bar) return;
     const buttons = bar.querySelectorAll<HTMLButtonElement>('.filter-category-btn');
     const posts = document.querySelectorAll<HTMLElement>('[data-post-category]');
+    const months = document.querySelectorAll<HTMLElement>('.blog-month-group');
+    const years = document.querySelectorAll<HTMLElement>('.blog-year');
 
     function applyFilter(category: string) {
       posts.forEach(post => {
         const match = category === 'all' || post.dataset.postCategory === category;
         post.style.display = match ? '' : 'none';
+      });
+      months.forEach(month => {
+        const hasMatches = Array.from(month.querySelectorAll<HTMLElement>('[data-post-category]'))
+          .some(post => post.style.display !== 'none');
+        month.style.display = hasMatches ? '' : 'none';
+      });
+      years.forEach(year => {
+        const entries = year.nextElementSibling as HTMLElement;
+        const hasMatches = Array.from(entries.querySelectorAll<HTMLElement>('.blog-month-group'))
+          .some(month => month.style.display !== 'none');
+        year.style.display = entries.style.display = hasMatches ? '' : 'none';
       });
       buttons.forEach(btn => {
         btn.classList.toggle('active', btn.dataset.category === category);
