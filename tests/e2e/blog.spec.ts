@@ -84,15 +84,57 @@ test.describe('Blog', () => {
     await expect(allBtn).toBeVisible();
   });
 
-  test('blog list category filter hides non-matching entries', async ({ page }) => {
-    await page.goto('/blog');
-    const categoryBtns = page.locator('.filter-category-btn:not([data-category="all"])');
-    const count = await categoryBtns.count();
-    if (count === 0) return;
-    await categoryBtns.first().click();
-    const visibleEntries = page.locator('.blog-entry:visible');
-    await expect(visibleEntries.first()).toBeVisible();
-  });
+  for (const path of ['/blog', '/pt-br/blog']) {
+    test(`${path}: category filter hides empty date groups and restores them`, async ({ page }) => {
+      await page.goto(path);
+      const categories = page.locator('.filter-category-btn:not([data-category="all"])');
+      const years = page.locator('.blog-year');
+      const months = page.locator('.blog-month-group');
+      const entries = page.locator('.blog-entry');
+
+      for (const button of await categories.all()) {
+        const category = await button.getAttribute('data-category');
+        await button.click();
+
+        for (const entry of await entries.all()) {
+          if (await entry.getAttribute('data-post-category') === category) {
+            await expect(entry).toBeVisible();
+          } else {
+            await expect(entry).toBeHidden();
+          }
+        }
+
+        for (const month of await months.all()) {
+          const matching = await month.locator('.blog-entry').evaluateAll(
+            (posts, selected) => posts.some(post => post.getAttribute('data-post-category') === selected),
+            category,
+          );
+          if (matching) await expect(month).toBeVisible();
+          else await expect(month).toBeHidden();
+        }
+
+        for (const year of await years.all()) {
+          const group = year.locator('xpath=following-sibling::*[1]');
+          const matching = await group.locator('.blog-entry').evaluateAll(
+            (posts, selected) => posts.some(post => post.getAttribute('data-post-category') === selected),
+            category,
+          );
+          if (matching) {
+            await expect(year).toBeVisible();
+            await expect(group).toBeVisible();
+          } else {
+            await expect(year).toBeHidden();
+            await expect(group).toBeHidden();
+          }
+        }
+      }
+
+      await page.locator('.filter-category-btn[data-category="all"]').click();
+      await expect(page.locator('.blog-entry:visible')).toHaveCount(await entries.count());
+      await expect(page.locator('.blog-month-group:visible')).toHaveCount(await months.count());
+      await expect(page.locator('.blog-year:visible')).toHaveCount(await years.count());
+    });
+  }
 
   test('blog list entries show reading time', async ({ page }) => {
     await page.goto('/blog');
