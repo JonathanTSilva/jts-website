@@ -25,7 +25,7 @@ jobs:
         with:
           package_json_file: package.json
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .node-version
           cache: 'pnpm'
@@ -40,7 +40,7 @@ jobs:
       # Same token as sync-content.yml: a PR opened with GITHUB_TOKEN would not start the
       # `ci` check that the main ruleset requires.
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           token: ${{ secrets.OBSIDIAN_SYNC_TOKEN }}
           add-paths: src/data/engineering-snapshot.json
