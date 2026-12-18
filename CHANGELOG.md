@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/JonathanTSilva/jts-website/compare/v1.2.0...v1.2.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* hide empty blog date groups when filtering ([#198](https://github.com/JonathanTSilva/jts-website/issues/198)) ([2d65a91](https://github.com/JonathanTSilva/jts-website/commit/2d65a919178f19ecd37b86f58e66fdaad3375870))
+
 ## [1.2.0](https://github.com/JonathanTSilva/jts-website/compare/v1.1.0...v1.2.0) (2026-11-25)
 
 
