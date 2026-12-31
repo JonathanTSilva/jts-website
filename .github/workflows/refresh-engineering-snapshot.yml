@@ -40,7 +40,7 @@ jobs:
       # Same token as sync-content.yml: a PR opened with GITHUB_TOKEN would not start the
       # `ci` check that the main ruleset requires.
       - name: Create Pull Request
-        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           token: ${{ secrets.OBSIDIAN_SYNC_TOKEN }}
           add-paths: src/data/engineering-snapshot.json
