@@ -156,6 +156,6 @@ I keep Windows for gaming, on a separate disk. After the install, I added Window
 
 I left Windows, went through Ubuntu, Pop!_OS and Arch, and at each step I automated my environment a bit more. Omarchy arrived when I already knew what I wanted, and it shipped exactly that, ready to use.
 
-This post stayed on desktop Linux. At work, the Linux I use is a different one: embedded systems, in devices and in the embedded lab I set up at home. That part of my history with Linux goes in a separate post.
+This post stayed on desktop Linux. At work, the Linux I use is a different one: embedded systems, in devices and in the embedded lab I set up at home. I covered that part of my history in [[2026-12-embedded-linux-journey.en|My relationship with embedded Linux]].
 
 Omarchy still needs to be added to forgenv. When I do it, I'll write about it.

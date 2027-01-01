@@ -156,6 +156,6 @@ Eu mantenho o Windows pra jogar, num disco separado. Depois da instalação, col
 
 Saí do Windows, passei por Ubuntu, Pop!_OS e Arch, e em cada etapa automatizei um pouco mais o meu ambiente. O Omarchy chegou quando eu já sabia o que queria, e entregou isso pronto.
 
-Este post ficou no Linux de desktop. No trabalho, o Linux que eu uso é outro: o de sistemas embarcados, nos dispositivos e no lab de embarcados que montei em casa. Essa parte da minha relação com o Linux fica pra um post separado.
+Este post ficou no Linux de desktop. No trabalho, o Linux que eu uso é outro: o de sistemas embarcados, nos dispositivos e no lab de embarcados que montei em casa. Contei essa parte da minha história em [[2026-12-embedded-linux-journey.pt-br|Minha relação com o Linux embarcado]].
 
 Ainda falta incluir o Omarchy no forgenv. Quando fizer, escrevo sobre isso.
